@@ -26,5 +26,5 @@ Final-year B.Tech Computer Engineering student at **NMIMS, Navi Mumbai** (2027),
 | [**Mainfreight Warehousing API Client**](https://github.com/Soham12-more/Mainfreight-Warehousing-System) | Spring Boot client: validation, retry with backoff, circuit breaker, idempotency keys, dead-letter handling, WireMock tests |
 | [**Banking REST API**](https://github.com/Soham12-more/banking-ledger-api) | Double-entry ledger, deadlock-free row locking, crash-safe idempotency, JWT security, Testcontainers |
 | [**AI Biodiversity Intelligence Agent**](https://github.com/Soham12-more/AI-biodiversity-Intelligence-Agent) | FastAPI + Claude API, hybrid RAG, guardrail against made-up numbers, deployed on Render |
-| [**CascadeShield**](https://github.com/anonjj/CascadeShield) *(with Jay Joshi)* | Microservice fault-injection testbed; my part: ML pipeline and experiment design |
+| [**CascadeShield**](https://github.com/anonjj/CascadeShield) *(with Jay Joshi)* | Microservice fault-injection testbed; my part: experiment design and runs, plus ML models for breaker latency |
 | [**Argentum AI**](https://github.com/Soham12-more/Argentum-AI-Autonomous-Silver-Market-Intelligence-System) | News sentiment → market-lifecycle detection → INVEST/HOLD/EXIT agent behind a Flask API |
